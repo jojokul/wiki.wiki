@@ -19,8 +19,6 @@
 ##### 文档示范
 - [通用API接口文档示例](/jojokul/wiki.wiki/wiki/通用API接口文档示例 "通用API接口文档示例")
 - [超长文档页内目录示例](/jojokul/wiki.wiki/wiki/超长文档页内目录示例 "超长文档页内目录示例")
-- **什么鬼**
-    - [通用API接口文档示例](/jojokul/wiki.wiki/wiki/通用API接口文档示例%20 "通用API接口文档示例")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
