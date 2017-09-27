@@ -2,7 +2,7 @@
 
 <br>
 
-![欢迎使用amWiki！](/jojokul/wiki.wiki/wiki/images/amWiki-logo.png "欢迎使用amWiki！")  
+![欢迎使用amWiki！](/jojokul/wiki/wiki/images/amWiki-logo.png "欢迎使用amWiki！")  
 
 
 ## 作者：王雪峰
