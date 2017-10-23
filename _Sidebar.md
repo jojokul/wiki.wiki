@@ -1,24 +1,30 @@
 
 ## WIKI 导航
 
-##### [首页](/jojokul/wiki/wiki)
+##### [首页](/jojokul//wiki)
 
-##### 学习amWiki
-- [amWiki轻文库简介](/jojokul/wiki/wiki/amWiki轻文库简介 "amWiki轻文库简介")
-- [amWiki功能导图](/jojokul/wiki/wiki/amWiki功能导图 "amWiki功能导图")
-- [如何开始一个新amWiki轻文库](/jojokul/wiki/wiki/如何开始一个新amWiki轻文库 "如何开始一个新amWiki轻文库")
-- [如何编辑amWiki轻文库](/jojokul/wiki/wiki/如何编辑amWiki轻文库 "如何编辑amWiki轻文库")
-- **学习markdown**
-    - [Markdown快速开始](/jojokul/wiki/wiki/Markdown快速开始 "Markdown快速开始")
-    - [amWiki与语法高亮](/jojokul/wiki/wiki/amWiki与语法高亮 "amWiki与语法高亮")
-    - [amWiki与流程图](/jojokul/wiki/wiki/amWiki与流程图 "amWiki与流程图")
-    - [Atom对Markdown的原生支持](/jojokul/wiki/wiki/Atom对Markdown的原生支持 "Atom对Markdown的原生支持")
-- [使用测试模块测试接口](/jojokul/wiki/wiki/使用测试模块测试接口 "使用测试模块测试接口")
-- [amWiki转接到任意域名进行接口测试](/jojokul/wiki/wiki/amWiki转接到任意域名进行接口测试 "amWiki转接到任意域名进行接口测试")
+##### 友乐商城
+- [W001-微信](/jojokul//wiki/W001-微信 "W001-微信")
+- [W002-友乐商城首页](/jojokul//wiki/W002-友乐商城首页 "W002-友乐商城首页")
+- [W003-商品详情页](/jojokul//wiki/W003-商品详情页 "W003-商品详情页")
+- [W004-点击购买](/jojokul//wiki/W004-点击购买 "W004-点击购买")
+- [W005-微信支付](/jojokul//wiki/W005-微信支付 "W005-微信支付")
+- [W006-支付成功](/jojokul//wiki/W006-支付成功 "W006-支付成功")
 
-##### 文档示范
-- [通用API接口文档示例](/jojokul/wiki/wiki/通用API接口文档示例 "通用API接口文档示例")
-- [超长文档页内目录示例](/jojokul/wiki/wiki/超长文档页内目录示例 "超长文档页内目录示例")
+##### 我的订单
+- [M001-个人中心](/jojokul//wiki/M001-个人中心 "M001-个人中心")
+- [M002-订单详情](/jojokul//wiki/M002-订单详情 "M002-订单详情")
+
+##### 地址
+- [A001-选择地址](/jojokul//wiki/A001-选择地址 "A001-选择地址")
+- [A002-填写地址](/jojokul//wiki/A002-填写地址 "A002-填写地址")
+- [A003-选择省](/jojokul//wiki/A003-选择省 "A003-选择省")
+- [A004-选择市](/jojokul//wiki/A004-选择市 "A004-选择市")
+- [A005-选择县](/jojokul//wiki/A005-选择县 "A005-选择县")
+
+##### 其他
+- [O001-微信授权](/jojokul//wiki/O001-微信授权 "O001-微信授权")
+- [O002-分享链接](/jojokul//wiki/O002-分享链接 "O002-分享链接")
 
 
 ﹊﹊﹊﹊﹊﹊﹊﹊﹊﹊  
